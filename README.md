@@ -23,7 +23,12 @@ This framework is inspired by "Scalable Backend Design" resources. Understanding
 - 5 min: Questions for the interviewer
 
 ## Introductions
-Briefly share your relevant experience. Example: _"Hi, I'm Alex. I've been developing for iOS/Android since 2010, focusing on frameworks and libraries. For the last 2.5 years, I led a team on the XYZ project, covering system design, planning, and technical mentorship."_ The purpose is to break the ice and highlight relevant skills.
+Briefly share your relevant experience. Example: 
+
+"Hi, I'm Mykyta. I've been developing for iOS for 5 years, focusing on frameworks and libraries. 
+For the last 3 years, I led a team on the Helion project, covering system design, planning, and technical mentorship."
+
+The purpose is to break the ice and highlight relevant skills.
 
 ## Defining The Task
 The interviewer presents the task, like "Design Twitter Feed." Determine the task's scope:
